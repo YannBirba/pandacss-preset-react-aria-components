@@ -26,7 +26,7 @@
     "pandacss-preset-react-aria-components": "workspace:*",
     "storybook": "^8.3.6",
     "typescript": "^5.5.2",
-    "vite": "^5.3.2",
+    "vite": "^6.0.0",
     "vite-tsconfig-paths": "^5.0.1"
   },
   "scripts": {
